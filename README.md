@@ -12,10 +12,25 @@ The color palette is drawn from Roman's **Carina Nebula Complex (Gum 31)** image
 
 Four high-resolution, borderless cropped images from Roman's debut release are included in `backgrounds/`:
 
-1. `1-carina-nebula.jpg` (`9811×6936`) — **Carina Nebula Complex** (default background)
-2. `2-orion-nebula.jpg` (`6457×5909`) — **Orion Nebula**
-3. `3-fornax-a.jpg` (`7159×3322`) — **Fornax A (NGC 1316 / NGC 1317)**
-4. `4-large-magellanic-cloud.jpg` (`11351×5649`) — **Large Magellanic Cloud**
+### 1. Carina Nebula Complex (Default)
+`backgrounds/1-carina-nebula.jpg` (`9811×6936`)
+
+![Carina Nebula Complex](backgrounds/1-carina-nebula.jpg)
+
+### 2. Orion Nebula
+`backgrounds/2-orion-nebula.jpg` (`6457×5909`)
+
+![Orion Nebula](backgrounds/2-orion-nebula.jpg)
+
+### 3. Fornax A (NGC 1316 / NGC 1317)
+`backgrounds/3-fornax-a.jpg` (`7159×3322`)
+
+![Fornax A](backgrounds/3-fornax-a.jpg)
+
+### 4. Large Magellanic Cloud
+`backgrounds/4-large-magellanic-cloud.jpg` (`11351×5649`)
+
+![Large Magellanic Cloud](backgrounds/4-large-magellanic-cloud.jpg)
 
 *Image credits: NASA, ESA, CSA, STScI.*
 
